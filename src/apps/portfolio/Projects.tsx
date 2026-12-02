@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { useLang, t } from '../../i18n/LangContext'
+import { useLang, t } from '../../i18n/lang'
 import Footer from '../../components/Footer'
 import styles from './Projects.module.css'
 
@@ -35,8 +35,8 @@ const projects: Project[] = [
     year: '2025',
     titleFr: 'mmoors.me — Site personnel',
     titleEn: 'mmoors.me — Personal website',
-    descFr: "Ce site. React + Vite + TypeScript, système i18n FR/EN maison, déployé sur Cloudflare Pages avec DNS sur Cloudflare.",
-    descEn: "This site. React + Vite + TypeScript, custom FR/EN i18n system, deployed to Cloudflare Pages with Cloudflare DNS.",
+    descFr: "Ce site. React + Vite + TypeScript, entièrement bilingue FR/EN, déployé sur Cloudflare Pages avec DNS sur Cloudflare.",
+    descEn: "This site. React + Vite + TypeScript, fully bilingual FR/EN, deployed to Cloudflare Pages with Cloudflare DNS.",
     tags: ['React', 'Vite', 'TypeScript', 'CSS Modules', 'Cloudflare'],
     status: 'live',
     statusFr: 'en ligne',
@@ -74,7 +74,7 @@ export default function Projects() {
     <div className={styles.wrapper}>
       <div className={styles.page}>
         <div className={`${styles.header} fade-up`} style={{ animationDelay: '0.05s' }}>
-          <p className={styles.eyebrow}>// {t('réalisations', 'work', lang)}</p>
+          <p className={styles.eyebrow}>{t('réalisations', 'work', lang)}</p>
           <h2 className={styles.title}>{t('projets', 'projects', lang)}</h2>
         </div>
 
@@ -87,9 +87,7 @@ export default function Projects() {
                   {t(p.statusFr, p.statusEn, lang)}
                 </span>
                 {p.link && (
-                  <a href={p.link} target="_blank" rel="noopener" style={{ marginLeft: 'auto', fontFamily: 'var(--sans)', fontSize: '10px', color: 'var(--ink-3)', letterSpacing: '0.04em', transition: 'color 0.15s' }}
-                    onMouseEnter={e => (e.currentTarget.style.color = 'var(--accent)')}
-                    onMouseLeave={e => (e.currentTarget.style.color = 'var(--ink-3)')}>
+                  <a href={p.link} target="_blank" rel="noopener" className={styles.repoLink}>
                     ↗ {p.link.replace('https://', '')}
                   </a>
                 )}

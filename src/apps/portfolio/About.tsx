@@ -1,4 +1,4 @@
-import { useLang, t } from '../../i18n/LangContext'
+import { useLang, t } from '../../i18n/lang'
 import Footer from '../../components/Footer'
 import styles from './About.module.css'
 
@@ -6,15 +6,15 @@ export default function About() {
   const { lang } = useLang()
 
   const stats = [
-    { labelFr: 'localisation', labelEn: 'location', valueFr: 'Alsace, FR', valueEn: 'Alsace, FR' },
+    { labelFr: 'localisation', labelEn: 'location', valueFr: 'Région Genève / Bâle', valueEn: 'Geneva / Basel area' },
     { labelFr: 'formation', labelEn: 'education', valueFr: 'UNIGE — Math, Info & Sciences du numérique', valueEn: 'UNIGE — Maths, CS & Digital Sciences' },
     { labelFr: 'objectif', labelEn: 'goal', valueFr: 'Bachelor Genève → Master EPFL / ETH', valueEn: 'Bachelor Geneva → Master EPFL / ETH' },
-    { labelFr: 'langues', labelEn: 'languages', valueFr: 'FR · EN (C1) · DE · NL', valueEn: 'FR · EN (C1) · DE · NL' },
+    { labelFr: 'langues', labelEn: 'languages', valueFr: 'FR (natif) · EN (C1) · DE · NL (compréhension)', valueEn: 'FR (native) · EN (C1) · DE · NL (comprehension)' },
   ]
 
   const education = [
     { date: '2025 —', role: t('Bachelor — Mathématiques, Informatique & Sciences du numérique', 'Bachelor — Maths, CS & Digital Sciences', lang), org: 'UNIGE, Genève' },
-    { date: '2022 – 2025', role: t('Terminale Générale — Maths & Physique-Chimie', 'Baccalauréat — Maths & Physics', lang), org: 'Lycée Don Bosco, Landser' },
+    { date: '2022 – 2025', role: t('Lycée — Baccalauréat Général (Maths & Physique-Chimie)', 'High school — Baccalauréat (Maths & Physics)', lang), org: 'Lycée Don Bosco, Landser' },
     { date: '2022 · 3 sem.', role: t("Stage — Industrie pharmaceutique", 'Internship — Pharmaceutical industry', lang), org: 'Roche' },
     { date: '2024', role: t("Stage d'observation — Commerce", 'Observation Internship — Retail', lang), org: 'Intersport' },
   ]
@@ -31,7 +31,7 @@ export default function About() {
     <div className={styles.wrapper}>
       <div className={styles.page}>
         <div className={`${styles.header} fade-up`} style={{ animationDelay: '0.05s' }}>
-          <p className={styles.eyebrow}>// {t('qui suis-je', 'who I am', lang)}</p>
+          <p className={styles.eyebrow}>{t('qui suis-je', 'who I am', lang)}</p>
           <h2 className={styles.title}>{t('à propos', 'about', lang)}</h2>
         </div>
 

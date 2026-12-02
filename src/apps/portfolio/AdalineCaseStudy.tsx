@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { useLang, t } from '../../i18n/LangContext'
+import { useLang, t } from '../../i18n/lang'
 import Footer from '../../components/Footer'
 import styles from './AdalineCaseStudy.module.css'
 
@@ -96,7 +96,7 @@ const REPLAY_SCRIPT: ReplayLine[] = [
   { type: 'recv', text: '← ACK seq=3' },
   { type: 'sent', text: "→ KEY 'k' seq=4" },
   { type: 'recv', text: '← ACK seq=4' },
-  { type: 'success', text: '✓ 47 keystrokes delivered, 1 retried, 0 dropped' },
+  { type: 'success', text: '✓ 4 keystrokes delivered, 1 retried, 0 dropped' },
 ]
 
 function ProtocolReplay() {
@@ -154,56 +154,37 @@ function ProtocolReplay() {
 }
 
 function ArchitectureDiagram() {
-  const boxes = [
-    { x: 10, title: 'Dashboard', subtitle: 'React · TS' },
-    { x: 204, title: 'Cloudflare Tunnel', subtitle: 'public ingress' },
-    { x: 398, title: 'RPi 5', subtitle: 'Python · Mosquitto' },
-    { x: 592, title: 'Pico W', subtitle: 'C · TinyUSB · lwIP' },
-    { x: 786, title: 'Target machine', subtitle: 'bare install' },
+  const nodes = [
+    { title: 'Dashboard', subtitle: 'React · TS' },
+    { title: 'Cloudflare Tunnel', subtitle: 'public ingress' },
+    { title: 'RPi 5', subtitle: 'Python · Mosquitto' },
+    { title: 'Pico W', subtitle: 'C · TinyUSB · lwIP' },
+    { title: 'Target machine', subtitle: 'bare install' },
   ]
-  const arrows = [
-    { from: 160, to: 204, label: 'MQTT / WebSocket', accent: false },
-    { from: 354, to: 398, label: 'tunnel', accent: false },
-    { from: 548, to: 592, label: 'UDP · ACK + seq', accent: true },
-    { from: 742, to: 786, label: 'HID USB', accent: false },
+  const links = [
+    { label: 'MQTT / WebSocket', accent: false },
+    { label: 'tunnel', accent: false },
+    { label: 'UDP · ACK + seq', accent: true },
+    { label: 'HID USB', accent: false },
   ]
 
   return (
-    <svg viewBox="0 0 940 150" style={{ width: '100%', minWidth: 720, height: 'auto', display: 'block' }}>
-      <defs>
-        <marker id="arrowhead" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
-          <path d="M0,0 L7,3.5 L0,7 Z" style={{ fill: 'var(--border-2)' }} />
-        </marker>
-        <marker id="arrowheadAccent" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
-          <path d="M0,0 L7,3.5 L0,7 Z" style={{ fill: 'var(--accent)' }} />
-        </marker>
-      </defs>
-
-      {arrows.map((a, i) => (
-        <g key={i}>
-          <line
-            x1={a.from} y1={77} x2={a.to - 8} y2={77}
-            style={{ stroke: a.accent ? 'var(--accent)' : 'var(--border-2)', strokeWidth: 1.5 }}
-            markerEnd={a.accent ? 'url(#arrowheadAccent)' : 'url(#arrowhead)'}
-          />
-          <text x={(a.from + a.to) / 2} y={66} textAnchor="middle" style={{ fontFamily: 'var(--sans)', fontSize: 10, fill: a.accent ? 'var(--accent)' : 'var(--ink-3)' }}>
-            {a.label}
-          </text>
-        </g>
+    <div className={styles.arch}>
+      {nodes.map((n, i) => (
+        <Fragment key={i}>
+          <div className={styles.archNode}>
+            <div className={styles.archNodeTitle}>{n.title}</div>
+            <div className={styles.archNodeSub}>{n.subtitle}</div>
+          </div>
+          {i < links.length && (
+            <div className={`${styles.archLink} ${links[i].accent ? styles.archLinkAccent : ''}`}>
+              <span className={styles.archLinkLabel}>{links[i].label}</span>
+              <span className={styles.archArrow}>→</span>
+            </div>
+          )}
+        </Fragment>
       ))}
-
-      {boxes.map((b, i) => (
-        <g key={i}>
-          <rect x={b.x} y={40} width={150} height={74} rx={6} style={{ fill: 'var(--bg-2)', stroke: 'var(--border)', strokeWidth: 1 }} />
-          <text x={b.x + 75} y={72} textAnchor="middle" style={{ fontFamily: 'var(--display)', fontSize: 13, fontWeight: 500, fill: 'var(--ink)' }}>
-            {b.title}
-          </text>
-          <text x={b.x + 75} y={90} textAnchor="middle" style={{ fontFamily: 'var(--sans)', fontSize: 10, fill: 'var(--ink-3)' }}>
-            {b.subtitle}
-          </text>
-        </g>
-      ))}
-    </svg>
+    </div>
   )
 }
 
@@ -218,7 +199,7 @@ export default function AdalineCaseStudy() {
         </Link>
 
         <div className={`${styles.header} fade-up`} style={{ animationDelay: '0.06s' }}>
-          <p className={styles.eyebrow}>// {t('étude de cas', 'case study', lang)}</p>
+          <p className={styles.eyebrow}>{t('étude de cas', 'case study', lang)}</p>
           <h1 className={styles.title}>Adaline</h1>
         </div>
 

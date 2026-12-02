@@ -62,6 +62,16 @@
   letter-spacing: 0.05em;
 }
 
+.repoLink {
+  margin-left: auto;
+  font-family: var(--sans);
+  font-size: 10px;
+  color: var(--ink-3);
+  letter-spacing: 0.04em;
+  transition: color 0.15s;
+}
+.repoLink:hover { color: var(--accent); }
+
 .status {
   font-family: var(--sans);
   font-weight: 500;
@@ -90,7 +100,7 @@
 .cardTitleLink:hover .cardTitle { color: var(--accent-2); }
 
 .desc {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--ink-2);
   line-height: 1.7;
   margin-bottom: 18px;

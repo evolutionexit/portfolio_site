@@ -92,15 +92,74 @@
 
 /* ── Diagram ── */
 .diagramWrap {
-  overflow-x: auto;
   border: 1px solid var(--border);
   border-radius: 4px;
-  padding: 24px 16px;
+  padding: 22px 18px;
   margin-bottom: 18px;
 }
 
-.diagramCaption {
+.arch {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+}
+
+.archNode {
+  flex: 1 1 0;
+  min-width: 0;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.archNodeTitle {
+  font-family: var(--display);
   font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.archNodeSub {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  color: var(--ink-3);
+  margin-top: 3px;
+}
+
+.archLink {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0 6px;
+  min-width: 64px;
+}
+
+.archLinkLabel {
+  font-family: var(--sans);
+  font-size: 9.5px;
+  color: var(--ink-3);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.archArrow {
+  color: var(--border-2);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.archLinkAccent .archLinkLabel,
+.archLinkAccent .archArrow {
+  color: var(--accent);
+}
+
+.diagramCaption {
+  font-size: 14px;
   color: var(--ink-2);
   line-height: 1.7;
   font-weight: 300;
@@ -147,7 +206,7 @@
 }
 
 .problemText {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--ink-2);
   line-height: 1.8;
   font-weight: 300;
@@ -277,4 +336,16 @@
 @media (max-width: 700px) {
   .page { padding: 80px 16px 60px; }
   .tlItem { grid-template-columns: 1fr; gap: 4px; }
+}
+
+@media (max-width: 620px) {
+  .arch { flex-direction: column; align-items: stretch; }
+  .archNode { width: 100%; }
+  .archLink {
+    flex-direction: row;
+    gap: 8px;
+    padding: 7px 0;
+    min-width: 0;
+  }
+  .archLink .archArrow { transform: rotate(90deg); }
 }

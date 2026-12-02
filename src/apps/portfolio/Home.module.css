@@ -39,12 +39,16 @@
 }
 
 .nameDim {
-  color: var(--ink-3);
+  color: #9aa0ac;
   font-weight: 400;
 }
 
+.namePeriod {
+  color: var(--accent);
+}
+
 .desc {
-  font-size: 15px;
+  font-size: 16px;
   color: var(--ink-2);
   line-height: 1.75;
   font-weight: 300;
@@ -58,6 +62,10 @@
   color: var(--ink-3);
   line-height: 1.9;
   margin-bottom: 44px;
+}
+
+.tag {
+  white-space: nowrap;
 }
 
 .dot {

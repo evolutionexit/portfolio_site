@@ -1,4 +1,4 @@
-import { useLang, t } from '../../i18n/LangContext'
+import { useLang, t } from '../../i18n/lang'
 import Footer from '../../components/Footer'
 import { entries } from './notesData'
 import styles from './Notes.module.css'
@@ -10,7 +10,7 @@ export default function Notes() {
     <div className={styles.wrapper}>
       <div className={styles.page}>
         <div className={`${styles.header} fade-up`} style={{ animationDelay: '0.05s' }}>
-          <p className={styles.eyebrow}>// {t('journal', 'log', lang)}</p>
+          <p className={styles.eyebrow}>{t('journal', 'log', lang)}</p>
           <h2 className={styles.title}>notes</h2>
         </div>
 

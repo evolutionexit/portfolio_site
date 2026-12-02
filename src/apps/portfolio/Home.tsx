@@ -1,5 +1,5 @@
 import { useNavigate, Link } from 'react-router-dom'
-import { useLang, t } from '../../i18n/LangContext'
+import { useLang, t } from '../../i18n/lang'
 import Footer from '../../components/Footer'
 import styles from './Home.module.css'
 
@@ -24,8 +24,8 @@ const selectedWork = [
     statusEn: 'live',
     titleFr: 'mmoors.me',
     titleEn: 'mmoors.me',
-    descFr: 'Ce site. React, Vite, TypeScript, système i18n FR/EN maison.',
-    descEn: 'This site. React, Vite, TypeScript, a hand-rolled FR/EN i18n system.',
+    descFr: 'Ce site. React, Vite, TypeScript, entièrement bilingue FR/EN.',
+    descEn: 'This site. React, Vite, TypeScript, fully bilingual FR/EN.',
     to: '/projects',
   },
   {
@@ -55,13 +55,13 @@ export default function Home() {
           </div>
 
           <h1 className={`${styles.name} fade-up`} style={{ animationDelay: '0.12s' }}>
-            Michel<br /><span className={styles.nameDim}>Moors.</span>
+            Michel<br /><span className={styles.nameDim}>Moors<span className={styles.namePeriod}>.</span></span>
           </h1>
 
           <p className={`${styles.desc} fade-up`} style={{ animationDelay: '0.2s' }}>
             {t(
-              "Je construis des systèmes qui relient matériel et logiciel, du firmware en C aux dashboards React — bientôt à l'UNIGE, en route vers l'EPFL.",
-              'I build systems that bridge hardware and software, from C firmware to React dashboards — incoming UNIGE, headed for EPFL.',
+              "Je construis des systèmes qui relient matériel et logiciel, du firmware en C aux dashboards React — à l'UNIGE, en route vers l'EPFL.",
+              'I build systems that bridge hardware and software, from C firmware to React dashboards — at UNIGE, headed for EPFL.',
               lang
             )}
           </p>

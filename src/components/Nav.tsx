@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { useLang, t } from '../i18n/LangContext'
+import { useLang, t } from '../i18n/lang'
 import styles from './Nav.module.css'
 
 export default function Nav() {
