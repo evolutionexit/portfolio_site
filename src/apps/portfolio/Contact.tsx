@@ -4,6 +4,8 @@ import styles from './Contact.module.css'
 
 export default function Contact() {
   const { lang } = useLang()
+  const cvHref = lang === 'fr' ? '/cv-fr.pdf' : '/cv-en.pdf'
+  const cvName = lang === 'fr' ? 'CV_Michel_Moors_FR.pdf' : 'CV_Michel_Moors_EN.pdf'
 
   return (
     <div className={styles.wrapper}>
@@ -25,7 +27,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <a href="/cv.pdf" className={styles.cvBtn} download="cv.pdf">
+          <a href={cvHref} className={styles.cvBtn} download={cvName}>
             <span>{t('↓ télécharger mon CV (PDF)', '↓ download CV (PDF)', lang)}</span>
             <span className={styles.arrow}>↓</span>
           </a>
