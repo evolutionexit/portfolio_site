@@ -16,6 +16,7 @@
 .left {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .eyebrow {
@@ -57,6 +58,9 @@
 }
 
 .tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
   font-family: var(--sans);
   font-size: 13px;
   color: var(--ink-3);
@@ -106,6 +110,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  min-width: 0;
 }
 
 .panel {
