@@ -44,8 +44,15 @@
   font-weight: 400;
 }
 
+/* the full stop, drawn as the orange cursor from the logo */
 .namePeriod {
-  color: var(--accent);
+  display: inline-block;
+  width: 0.2em;
+  height: 0.2em;
+  margin-left: 0.08em;
+  overflow: hidden;
+  background: var(--cursor);
+  color: transparent;
 }
 
 .desc {

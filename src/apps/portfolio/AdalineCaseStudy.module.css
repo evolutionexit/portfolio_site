@@ -115,7 +115,7 @@
 }
 
 .archNodeTitle {
-  font-family: var(--display);
+  font-family: var(--sans);
   font-size: 13px;
   font-weight: 500;
   color: var(--ink);

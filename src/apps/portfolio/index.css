@@ -1,19 +1,20 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:        #0b0c0e;
+  --bg:        #0e0f11;
   --bg-2:      #131519;
   --bg-3:      #16181d;
   --border:    #1d1f23;
   --border-2:  #2a2d34;
-  --ink:       #edeef1;
+  --ink:       #e8e6e1;
   --ink-2:     #b0b5be;
   --ink-3:     #868b96;
-  --accent:    #ff6a1f;
-  --accent-2:  #ff8f4d;
-  --accent-dim:#2a1710;
+  --accent:    #4f86ff;
+  --accent-2:  #85abff;
+  --accent-dim:#14203f;
+  --cursor:    #ff7a1a;
   --green:     #5fe39a;
-  --display:   'Space Grotesk', sans-serif;
+  --display:   'JetBrains Mono', ui-monospace, monospace;
   --sans:      'IBM Plex Sans', system-ui, sans-serif;
 }
 
