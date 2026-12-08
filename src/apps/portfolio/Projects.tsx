@@ -19,7 +19,7 @@ interface Project {
 
 const projects: Project[] = [
   {
-    year: '2024 —',
+    year: '2025 —',
     titleFr: 'Adaline — Contrôle clavier USB sans fil',
     titleEn: 'Adaline — Wireless USB Keyboard Control',
     descFr: "Système permettant d'installer un OS à distance sur une machine vierge via émulation clavier USB. Chaîne complète : dashboard React → MQTT/WebSocket → Cloudflare Tunnel → RPi 5 → UDP → Pico W → HID USB → machine cible. Firmware en C avec TinyUSB et lwIP.",
