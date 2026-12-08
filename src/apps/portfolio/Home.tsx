@@ -29,7 +29,7 @@ const selectedWork = [
     to: '/projects',
   },
   {
-    year: '2025',
+    year: '2026',
     status: 'done' as const,
     statusFr: 'terminé',
     statusEn: 'done',

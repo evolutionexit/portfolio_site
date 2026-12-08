@@ -44,7 +44,7 @@ const projects: Project[] = [
     link: 'https://mmoors.me',
   },
   {
-    year: '2025',
+    year: '2026',
     titleFr: 'CartPole — Q-Learning & PPO',
     titleEn: 'CartPole — Q-Learning & PPO',
     descFr: "Implémentation et comparaison de Q-Learning et PPO (Proximal Policy Optimization) sur l'environnement CartPole de Gymnasium. PyTorch, réseaux actor-critic, visualisations matplotlib. Présenté au Grand Oral de terminale.",
