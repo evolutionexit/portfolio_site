@@ -4,7 +4,7 @@
   display: flex; align-items: center; justify-content: space-between;
   padding: 0 56px;
   height: 72px;
-  background: rgba(11,12,14,0.88);
+  background: rgba(14,15,17,0.88);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -15,6 +15,15 @@
   font-weight: 500;
   letter-spacing: -0.01em;
   color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mark {
+  width: 26px;
+  height: 26px;
+  display: block;
 }
 
 .links {

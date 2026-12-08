@@ -13,14 +13,14 @@ export default function About() {
   ]
 
   const education = [
-    { date: '2025 —', role: t('Bachelor — Mathématiques, Informatique & Sciences du numérique', 'Bachelor — Maths, CS & Digital Sciences', lang), org: 'UNIGE, Genève' },
-    { date: '2022 – 2025', role: t('Lycée — Baccalauréat Général (Maths & Physique-Chimie)', 'High school — Baccalauréat (Maths & Physics)', lang), org: 'Lycée Don Bosco, Landser' },
+    { date: '2026 —', role: t('Bachelor — Mathématiques, Informatique & Sciences du numérique', 'Bachelor — Maths, CS & Digital Sciences', lang), org: 'UNIGE, Genève' },
+    { date: '2023 – 2026', role: t('Lycée — Baccalauréat Général (Maths & Physique-Chimie)', 'High school — Baccalauréat (Maths & Physics)', lang), org: 'Lycée Don Bosco, Landser' },
     { date: '2022 · 3 sem.', role: t("Stage — Industrie pharmaceutique", 'Internship — Pharmaceutical industry', lang), org: 'Roche' },
     { date: '2024', role: t("Stage d'observation — Commerce", 'Observation Internship — Retail', lang), org: 'Intersport' },
   ]
 
   const achievements = [
-    { date: '2025', role: 'Grand Oral — Mathématiques', org: t("Gradient & RL : Q-Learning vs PPO sur CartPole", 'Gradient & RL: Q-Learning vs PPO on CartPole', lang) },
+    { date: '2026', role: 'Grand Oral — Mathématiques', org: t("Gradient & RL : Q-Learning vs PPO sur CartPole", 'Gradient & RL: Q-Learning vs PPO on CartPole', lang) },
     { date: '2024', role: t('Olympiades de NSI — projet classé', 'NSI Olympiad — ranked project', lang), org: t('Tour 3D du Louvre', '3D Louvre tour', lang) },
     { date: '2023 – 2024', role: t('Olympiades de Mathématiques', 'Mathematics Olympiad', lang), org: 'Lycée Don Bosco' },
     { date: '2023 – 2024', role: t('Rallye des Mathématiques', 'Mathematics Rally', lang), org: t('2 participations', '2 participations', lang) },

@@ -8,6 +8,7 @@ export default function Nav() {
   return (
     <nav className={styles.nav}>
       <NavLink to="/" className={styles.logo}>
+        <img src="/favicon.svg" alt="" className={styles.mark} />
         Michel Moors
       </NavLink>
 

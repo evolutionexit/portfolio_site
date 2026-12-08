@@ -7,7 +7,7 @@ const tags = ['C / Embedded', 'Python', 'React', 'TypeScript', 'MQTT', 'Raspberr
 
 const selectedWork = [
   {
-    year: '2024 —',
+    year: '2025 —',
     status: 'active' as const,
     statusFr: 'en cours',
     statusEn: 'active',
